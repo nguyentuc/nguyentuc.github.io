@@ -8,16 +8,14 @@ redirect_from:
   - /about.html
 ---
 
-I am an PhD student in Computer Science at [Indiana University (IUB)](https://luddy.indiana.edu/index.html), advised by [Prof. Thai Le](https://lethaiq.github.io/tql3/). My research focuses on developing interpretable and principled methods to improve the efficiency, reasoning capability, and safety of large language models (LLMs).
+I am a Ph.D. student in Computer Science at [Indiana University Bloomington](https://luddy.indiana.edu/index.html), advised by [Prof. Thai Le](https://lethaiq.github.io/tql3/), specializing in **large language model (LLM) post-training**. My foundational research establishes how to efficiently control and safeguard model behavior through **parameter-efficient fine-tuning and activation engineering** (e.g., <span class="conf conf-neurips">NeurIPS 2026</span> Spotlight, <span class="conf conf-emnlp">EMNLP 2024</span> Oral). Building on these representation- and parameter-level interventions, my core research agenda is dedicated to advancing **LLM post-training techniques**, particularly utilizing continuous latent space interventions to fundamentally scale **model alignment and complex reasoning** without the prohibitive costs of extensive retraining.
 
 ## News
 
-**[New]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
-
-<div markdown="1" style="max-height: 220px; overflow-y: auto; padding: 0.25em 0.75em; border: 1px solid #e5e5e5; border-radius: 6px;">
+<div markdown="1" style="max-height: 380px; overflow-y: auto; padding: 0.25em 0.75em; border: 1px solid #e5e5e5; border-radius: 6px;">
 
 - **[Dec 2026]** Our paper "Preserving Along the Training History for Replay-Free Continual Learning of Large Language Models" was accepted at <span class="conf conf-aaai">AAAI 2027</span>.
-- **[Oct 2026]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight** and at the [NeurIPS 2026 TTCL Workshop](https://ttcl-agents.github.io/).
+- **[Oct 2026]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
 - **[Oct 2026]** I received the NeurIPS 2026 Financial Assistance Award.
 - **[Sep 2026]** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at <span class="conf conf-emnlp">EMNLP 2026</span>.
 - **[Sep 2026]** I am serving as a reviewer for ICLR 2027.
