@@ -40,11 +40,6 @@ redirect_from:
 * Luddy Graduate Research Award (1 of 300+) ($500) — *May 2025*
 * [AAAI-25 Student Scholarship](https://aaai.org/conference/aaai/aaai-25/student-scholarhip-volunteer-program/) — *Dec 2024*
 * [Jetstream2 AI Fellow](https://jetstream-cloud.org/programs/ai-fellows.html), Indiana University ($5,000) — *Dec 2024*
-* [FNC Founders Graduate Fellowship](https://cs.olemiss.edu/fnc-founders-graduate-fellowship/), University of Mississippi — *2023*
-* [OAMLS](https://www.acml-conf.org/2022/oamls.html) Scholarship — *Nov 2022*
-* Highest-Ranked Master's Thesis, SoICT – HUST — *2021*
-* Research Scholarship for Master's Student, VinIF – VinUni — *2019–2021*
-* Highest-Ranked Engineering Thesis, SoICT – HUST — *2019*
 
 <!-- Research Experience
 ====== -->
