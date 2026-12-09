@@ -93,34 +93,6 @@ redirect_from:
 9. **Tuc Nguyen**, Dung Duy Le, Anh Ta. "Learning Weighted Product Spaces Representations for Graphs of Heterogeneous Structures". <span class="conf conf-iclr">ICLR 2022 Workshop</span> Geometrical and Topological Representation Learning
 10. **Tuc Nguyen**, Linh Ngo Van, Khoat Than. "Modeling the Sequential Behaviors of Online Users in Recommender Systems". Artificial Intelligence and Machine Learning for Multi-Domain Operations Applications, *SPIE*, 2019
 
-<!-- Preprints
-====== -->
-<h2 style="color:#87CEEB">Preprints & Under Review</h2>
-<hr>
-(\*) denotes equal contribution. *To systematically drive compounding gains at the post-training frontier, my recent work spans four orthogonal axes: activation engineering, advanced optimization, preference learning, and continual adaptation.*
-
-**I. Primary Lead: LLM Latent Steering & Hardware-Aware Optimization**
-
-1. **Tuc Nguyen**, Marcos Gutiérrez-del-Pozo, Eduardo Paluzo-Hidalgo, Yifan Hu, Adaku Uchendu, Thai Le. "TopoSteer: Topological Layer Selection for Activation Steering in LLMs". *Under Review*, 2026
-2. **Tuc Nguyen**, Thai Le. "ATLAS: Verifier-Guided Adaptive Latent Steering for Efficient LLM Reasoning". *Under Review*, 2026 [[PDF](https://arxiv.org/pdf/2601.03093)]
-3. **Tuc Nguyen**, Kartikeya Bhardwaj, Nithin S Ramesan, Harris Teague. "A Continuous Relaxation of Quantization-Aware Training". *Under Review*, 2026 — *research during Summer 2026 internship at Qualcomm AI Research*
-
-**II. Preference Learning & Alignment (Collaborative)**
-
-1. Yan Yueru, **Tuc Nguyen**, Melissa Lieffers, Su Bo, Thai Le. "ShareChat: Dataset of Chatbot Conversations in the Wild". *Under Review*, 2026 [[PDF](https://arxiv.org/pdf/2512.17843)]
-2. Dat Phi Van\*, Ngo Vu Minh\*, Nguyen Hai Linh\*, **Tuc Nguyen\***, Linh Ngo Van, Thin Nguyen, Ngoc-Thanh Dinh, Trung Le. "Beyond Likelihood: A Preference Learning Perspective on Supervised Fine-Tuning". *Under Review*, 2026
-3. Tran Thang Duc\*, Nguyen Tien-Phat\*, Le Tue\*, **Tuc Nguyen**, Van Linh, Le Trung. "Divergence-Unified Asymmetric Learning for Self-Play Language Model Alignment". *Under Review*, 2026
-
-**III. Advanced Optimization Dynamics (Collaborative)**
-
-1. Dat Phi Van\*, Ngo Vu Minh\*, **Tuc Nguyen\***, Thin Nguyen, Ngoc-Thanh Dinh, Trung Le. "Orthogonal Witness Control for Muon Optimization via Sigmoid Spectral Reshaping". *Under Review*, 2026
-2. Tien-Phat Nguyen\*, Truong Nguyen\*, Minh-Phuc Truong\*, **Tuc Nguyen**, James Bailey, Trung Le. "Spectral Flattening Is Not Enough: When Muon Improves Learning Rates and Convergence". *Under Review*, 2026
-3. Pham Khanh Chi\*, Quoc Phong Dao\*, **Tuc Nguyen**, Linh Ngo Van, Trung Le. "NuNo-KD: Spectral-Aware Knowledge Distillation via Nuclear Norm Matching". *Under Review*, 2026
-
-**IV. Continual Learning & Foundational Representations**
-
-1. Minh Chu Xuan\*, Binh Anh Nguyen\*, **Tuc Nguyen**, Ngoc-Thanh Dinh, Thien Huu Nguyen, Trung Le. "Protecting Continual Reasoning with Depth-Informed Trust Regions". *Under Review*, 2026
-
 <!-- Teaching
 ====== -->
 <h2 style="color:#87CEEB">Teaching Experience</h2>
