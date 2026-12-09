@@ -10,8 +10,6 @@ redirect_from:
 
 I am an PhD student in Computer Science at [Indiana University (IUB)](https://luddy.indiana.edu/index.html), advised by [Prof. Thai Le](https://lethaiq.github.io/tql3/). My research focuses on developing interpretable and principled methods to improve the efficiency, reasoning capability, and safety of large language models (LLMs).
 
-**Last update: December 2026. Please feel free to reach out if you need my most recent CV!**
-
 ## News
 
 **[New]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight** (top 0.95%), and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
