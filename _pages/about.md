@@ -10,5 +10,39 @@ redirect_from:
 
 I am an PhD student in Computer Science at [Indiana University (IUB)](https://luddy.indiana.edu/index.html), advised by [Prof. Thai Le](https://lethaiq.github.io/tql3/). My research focuses on developing interpretable and principled methods to improve the efficiency, reasoning capability, and safety of large language models (LLMs).
 
+**Last update: December 2026. Please feel free to reach out if you need my most recent CV!**
 
-**Last update: August 2025. The new profile page will be updated soon! Please feel free to reach out if you need my most recent CV!**
+## News
+
+**[New]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight** (top 0.95%), and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
+
+### 2026
+
+- **Dec 2026:** Our paper "Preserving Along the Training History for Replay-Free Continual Learning of Large Language Models" was accepted at **AAAI 2027**.
+- **Oct 2026:** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight** (top 0.95%) and at the [NeurIPS 2026 TTCL Workshop](https://ttcl-agents.github.io/).
+- **Oct 2026:** I received the NeurIPS 2026 Financial Assistance Award.
+- **Sep 2026:** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at **EMNLP 2026**.
+- **Sep 2026:** I am serving as a reviewer for ICLR 2027.
+- **May 2026:** I joined **Qualcomm AI Research** in San Diego as a Research Intern (May–Aug 2026), working on 2-bit quantization-aware training for LLMs.
+- **Apr 2026:** I received the NSF ACCESS Travel Scholarship for AI Unlocked.
+- **Feb 2026:** I received the CRA-WP Grad Cohort Workshop Fellowship.
+
+### 2025
+
+- **Dec 2025:** I was selected as a Jetstream2 AI Fellow at Indiana University.
+- **Sep 2025:** Our paper "Unraveling Interwoven Roles of Large Language Models in Authorship Privacy: Obfuscation, Mimicking, and Verification" was accepted at **EMNLP 2025** [[pdf](https://aclanthology.org/2025.emnlp-main.753.pdf)] [[code](https://github.com/nguyentuc/authorship_privacy)].
+- **May 2025:** I received the Luddy Graduate Research Award (1 of 300+).
+
+### 2024
+
+- **Dec 2024:** Our paper "NoMatterXAI: Generating 'No Matter What' Alterfactual Examples for Explaining Black-Box Text Classification Models" was accepted at **AAAI 2025** [[pdf](https://www.arxiv.org/abs/2408.10528)] [[code](https://github.com/nguyentuc/NomatterXAI)].
+- **Dec 2024:** I received the [AAAI-25 Student Scholarship](https://aaai.org/conference/aaai/aaai-25/student-scholarhip-volunteer-program/).
+
+## Selected Honors & Awards
+
+- NeurIPS 2026 Financial Assistance Award (full registration & accommodation) — *Oct 2026*
+- NSF ACCESS Travel Scholarship for [AI Unlocked](https://www.colorado.edu/rc/ai-unlocked-empowering-higher-education-through-research-and-discovery) ($2,500) — *Apr 2026*
+- [CRA-WP Grad Cohort Workshop Fellowship](https://cra.org/cra-wp/events/2026-cra-wp-grad-cohort-workshop/) — *Feb 2026*
+- [Jetstream2 AI Fellow](https://jetstream-cloud.org/programs/ai-fellows.html), Indiana University ($5,000) — *Dec 2025*
+- Luddy Graduate Research Award (1 of 300+) ($500) — *May 2025*
+- [AAAI-25 Student Scholarship](https://aaai.org/conference/aaai/aaai-25/student-scholarhip-volunteer-program/) — *Dec 2024*
