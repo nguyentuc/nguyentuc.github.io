@@ -12,12 +12,12 @@ I am an PhD student in Computer Science at [Indiana University (IUB)](https://lu
 
 ## News
 
-**[New]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight** (top 0.95%), and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
+**[New]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
 
 ### 2026
 
 - **Dec 2026:** Our paper "Preserving Along the Training History for Replay-Free Continual Learning of Large Language Models" was accepted at **AAAI 2027**.
-- **Oct 2026:** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight** (top 0.95%) and at the [NeurIPS 2026 TTCL Workshop](https://ttcl-agents.github.io/).
+- **Oct 2026:** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight** and at the [NeurIPS 2026 TTCL Workshop](https://ttcl-agents.github.io/).
 - **Oct 2026:** I received the NeurIPS 2026 Financial Assistance Award.
 - **Sep 2026:** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at **EMNLP 2026**.
 - **Sep 2026:** I am serving as a reviewer for ICLR 2027.
