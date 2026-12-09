@@ -12,22 +12,22 @@ I am an PhD student in Computer Science at [Indiana University (IUB)](https://lu
 
 ## News
 
-**[New]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
+**[New]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
 
 <div markdown="1" style="max-height: 220px; overflow-y: auto; padding: 0.25em 0.75em; border: 1px solid #e5e5e5; border-radius: 6px;">
 
-- **[Dec 2026]** Our paper "Preserving Along the Training History for Replay-Free Continual Learning of Large Language Models" was accepted at **AAAI 2027**.
-- **[Oct 2026]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at **NeurIPS 2026** as a **Spotlight** and at the [NeurIPS 2026 TTCL Workshop](https://ttcl-agents.github.io/).
+- **[Dec 2026]** Our paper "Preserving Along the Training History for Replay-Free Continual Learning of Large Language Models" was accepted at <span class="conf conf-aaai">AAAI 2027</span>.
+- **[Oct 2026]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight** and at the [NeurIPS 2026 TTCL Workshop](https://ttcl-agents.github.io/).
 - **[Oct 2026]** I received the NeurIPS 2026 Financial Assistance Award.
-- **[Sep 2026]** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at **EMNLP 2026**.
+- **[Sep 2026]** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at <span class="conf conf-emnlp">EMNLP 2026</span>.
 - **[Sep 2026]** I am serving as a reviewer for ICLR 2027.
 - **[May 2026]** I joined **Qualcomm AI Research** in San Diego as a Research Intern (May–Aug 2026), working on 2-bit quantization-aware training for LLMs.
 - **[Apr 2026]** I received the NSF ACCESS Travel Scholarship for AI Unlocked.
 - **[Feb 2026]** I received the CRA-WP Grad Cohort Workshop Fellowship.
 - **[Dec 2025]** I was selected as a Jetstream2 AI Fellow at Indiana University.
-- **[Sep 2025]** Our paper "Unraveling Interwoven Roles of Large Language Models in Authorship Privacy: Obfuscation, Mimicking, and Verification" was accepted at **EMNLP 2025** [[pdf](https://aclanthology.org/2025.emnlp-main.753.pdf)] [[code](https://github.com/nguyentuc/authorship_privacy)].
+- **[Sep 2025]** Our paper "Unraveling Interwoven Roles of Large Language Models in Authorship Privacy: Obfuscation, Mimicking, and Verification" was accepted at <span class="conf conf-emnlp">EMNLP 2025</span> [[pdf](https://aclanthology.org/2025.emnlp-main.753.pdf)] [[code](https://github.com/nguyentuc/authorship_privacy)].
 - **[May 2025]** I received the Luddy Graduate Research Award (1 of 300+).
-- **[Dec 2024]** Our paper "NoMatterXAI: Generating 'No Matter What' Alterfactual Examples for Explaining Black-Box Text Classification Models" was accepted at **AAAI 2025** [[pdf](https://www.arxiv.org/abs/2408.10528)] [[code](https://github.com/nguyentuc/NomatterXAI)].
+- **[Dec 2024]** Our paper "NoMatterXAI: Generating 'No Matter What' Alterfactual Examples for Explaining Black-Box Text Classification Models" was accepted at <span class="conf conf-aaai">AAAI 2025</span> [[pdf](https://www.arxiv.org/abs/2408.10528)] [[code](https://github.com/nguyentuc/NomatterXAI)].
 - **[Dec 2024]** I received the [AAAI-25 Student Scholarship](https://aaai.org/conference/aaai/aaai-25/student-scholarhip-volunteer-program/).
 
 </div>

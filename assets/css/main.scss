@@ -39,3 +39,19 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* Conference tags: one colour per venue, shared across years */
+.conf {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.85em;
+  line-height: 1.4;
+  padding: 0.05em 0.45em;
+  border-radius: 0.3em;
+  white-space: nowrap;
+}
+.conf-neurips { background: #fee2e2; color: #b91c1c; } /* red */
+.conf-aaai    { background: #dbeafe; color: #1d4ed8; } /* blue */
+.conf-emnlp   { background: #dcfce7; color: #15803d; } /* green */
+.conf-acl     { background: #f3e8ff; color: #7e22ce; } /* purple */
+.conf-iclr    { background: #ffedd5; color: #c2410c; } /* orange */
+.conf-icml    { background: #ccfbf1; color: #0f766e; } /* teal */

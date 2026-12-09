@@ -2,7 +2,7 @@
 title: "Learning Weighted Product Spaces Representations for Graphs of Heterogeneous Structure"
 collection: publications
 permalink: /publications/weighted_product_space
-venue: "ICLR on Geometrical and Topological Representation Learning, 2022"
+venue: "<span class=\"conf conf-iclr\">ICLR 2022 Workshop</span> Geometrical and Topological Representation Learning"
 award: ""
 authors: '<b>Tuc Nguyen</b>, Dung D.Le, Anh Ta'
 paper: ""
