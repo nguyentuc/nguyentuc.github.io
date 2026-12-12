@@ -14,6 +14,7 @@ I am a Ph.D. student in Computer Science at [Indiana University Bloomington](htt
 
 <div markdown="1" style="max-height: 380px; overflow-y: auto; padding: 0.25em 0.75em; border: 1px solid #e5e5e5; border-radius: 6px;">
 
+- **[Dec 2026]** Our NeurIPS 2026 Spotlight paper on INNSteer was featured by the Luddy School of Informatics, Computing, and Engineering: "[Luddy Ph.D. student's paper spotlighted by prestigious conference](https://news.iu.edu/luddy/live/news/55028-luddy-phd-students-paper-spotlighted-by)".
 - **[Dec 2026]** Our paper "Preserving Along the Training History for Replay-Free Continual Learning of Large Language Models" was accepted at <span class="conf conf-aaai">AAAI 2027</span>.
 - **[Oct 2026]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
 - **[Oct 2026]** I received the NeurIPS 2026 Financial Assistance Award.
