@@ -29,7 +29,7 @@ I am a Ph.D. student in Computer Science at [Indiana University Bloomington](htt
 - **[Dec 2024]** Our paper "NoMatterXAI: Generating 'No Matter What' Alterfactual Examples for Explaining Black-Box Text Classification Models" was accepted at <span class="conf conf-aaai">AAAI 2025</span> [[pdf](https://www.arxiv.org/abs/2408.10528)] [[code](https://github.com/nguyentuc/NomatterXAI)].
 - **[Dec 2024]** I received the [AAAI-25 Student Scholarship](https://aaai.org/conference/aaai/aaai-25/student-scholarhip-volunteer-program/).
 - **[Sep 2024]** Our paper "ADAPTERS MIXUP: Mixing Parameter-Efficient Adapters to Enhance the Adversarial Robustness of Fine-tuned Pre-trained Text Classifiers" was accepted at <span class="conf conf-emnlp">EMNLP 2024</span> as an **Oral** presentation [[pdf](https://arxiv.org/abs/2401.10111)].
-- **[May 2024]** Our paper "Generalizability of Mixture of Domain-Specific Adapters from the Lens of Signed Weight Directions and its Application to Effective Model Pruning" was accepted at <span class="conf conf-acl">ACL 2024</span> (Long, Main) [[pdf](https://aclanthology.org/2024.acl-long.700/)].
+- **[May 2024]** Our paper "Generalizability of Mixture of Domain-Specific Adapters from the Lens of Signed Weight Directions and its Application to Effective Model Pruning" was accepted at <span class="conf conf-acl">ACL 2024</span> [[pdf](https://aclanthology.org/2024.acl-long.700/)].
 
 </div>
 
