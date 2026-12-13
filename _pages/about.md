@@ -10,7 +10,7 @@ redirect_from:
 
 I am a Ph.D. student in Computer Science at [Indiana University Bloomington](https://luddy.indiana.edu/index.html), advised by [Prof. Thai Le](https://lethaiq.github.io/tql3/), specializing in **large language model (LLM) post-training**. My foundational research establishes how to efficiently control and safeguard model behavior through **parameter-efficient fine-tuning and activation engineering** (e.g., <span class="conf conf-neurips">NeurIPS 2026</span> Spotlight, <span class="conf conf-emnlp">EMNLP 2024</span> Oral). Building on these representation- and parameter-level interventions, my core research agenda is dedicated to advancing **LLM post-training techniques**, particularly utilizing continuous latent space interventions to fundamentally scale **model alignment and complex reasoning** without the prohibitive costs of extensive retraining.
 
-## News
+## Recent News
 
 <div markdown="1" style="max-height: 380px; overflow-y: auto; padding: 0.25em 0.75em; border: 1px solid #e5e5e5; border-radius: 6px;">
 
@@ -28,6 +28,8 @@ I am a Ph.D. student in Computer Science at [Indiana University Bloomington](htt
 - **[May 2025]** I received the Luddy Graduate Research Award (1 of 300+).
 - **[Dec 2024]** Our paper "NoMatterXAI: Generating 'No Matter What' Alterfactual Examples for Explaining Black-Box Text Classification Models" was accepted at <span class="conf conf-aaai">AAAI 2025</span> [[pdf](https://www.arxiv.org/abs/2408.10528)] [[code](https://github.com/nguyentuc/NomatterXAI)].
 - **[Dec 2024]** I received the [AAAI-25 Student Scholarship](https://aaai.org/conference/aaai/aaai-25/student-scholarhip-volunteer-program/).
+- **[Sep 2024]** Our paper "ADAPTERS MIXUP: Mixing Parameter-Efficient Adapters to Enhance the Adversarial Robustness of Fine-tuned Pre-trained Text Classifiers" was accepted at <span class="conf conf-emnlp">EMNLP 2024</span> as an **Oral** presentation [[pdf](https://arxiv.org/abs/2401.10111)].
+- **[May 2024]** Our paper "Generalizability of Mixture of Domain-Specific Adapters from the Lens of Signed Weight Directions and its Application to Effective Model Pruning" was accepted at <span class="conf conf-acl">ACL 2024</span> (Long, Main) [[pdf](https://aclanthology.org/2024.acl-long.700/)].
 
 </div>
 
