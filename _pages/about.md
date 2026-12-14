@@ -19,7 +19,10 @@ I am a Ph.D. student in Computer Science at [Indiana University Bloomington](htt
 - **[Oct 2026]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/). See you in Atlanta in December!
 - **[Oct 2026]** I received the NeurIPS 2026 Financial Assistance Award.
 - **[Sep 2026]** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at <span class="conf conf-emnlp">EMNLP 2026</span>.
-- **[Sep 2026]** I am serving as a reviewer for ICLR 2027, NeurIPS 2026, ACL Rolling Review (May, Sep, and Oct 2026 cycles), and the Neurocomputing journal.
+- **[Sep 2026]** I am serving as a reviewer for ICLR 2027.
+- **[Sep 2026]** I am serving as a reviewer for ACL Rolling Review (May, Sep, and Oct 2026 cycles).
+- **[Sep 2026]** I am serving as a reviewer for NeurIPS 2026.
+- **[Sep 2026]** I am serving as a reviewer for the Neurocomputing journal.
 - **[May 2026]** I joined **Qualcomm AI Research** in San Diego as a Research Intern (May–Aug 2026), working on 2-bit quantization-aware training for LLMs.
 - **[Apr 2026]** I received the NSF ACCESS Travel Scholarship for AI Unlocked.
 - **[Feb 2026]** I received the CRA-WP Grad Cohort Workshop Fellowship.
