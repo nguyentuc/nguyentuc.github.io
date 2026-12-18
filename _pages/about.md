@@ -12,7 +12,7 @@ I am a Ph.D. student in Computer Science at [Indiana University Bloomington](htt
 
 ## Recent News
 
-<div markdown="1" style="max-height: 380px; overflow-y: auto; padding: 0.25em 0.75em; border: 1px solid #e5e5e5; border-radius: 6px;">
+<div markdown="1" style="max-height: 520px; overflow-y: auto; padding: 0.25em 0.75em; border: 1px solid #e5e5e5; border-radius: 6px;">
 
 - **[Dec 2026]** Our paper "Orthogonal Witness Control for Muon Optimization via Sigmoid Spectral Reshaping" was accepted at <span class="conf conf-iclr">ICLR 2027</span>.
 - **[Dec 2026]** Our paper "Protecting Continual Reasoning with Depth-Informed Trust Regions" was accepted at <span class="conf conf-iclr">ICLR 2027</span>.
