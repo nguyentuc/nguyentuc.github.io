@@ -1,6 +1,7 @@
 ---
 title: "Protecting Continual Reasoning with Depth-Informed Trust Regions"
 collection: publications
+published: false
 permalink: /publications/depth_trust_regions
 venue: "<span class=\"conf conf-iclr\">ICLR 2027</span>"
 award: ""
