@@ -20,7 +20,7 @@ I am a Ph.D. student in Computer Science at [Indiana University Bloomington](htt
 - **[Dec 2026]** Our paper "Preserving Along the Training History for Replay-Free Continual Learning of Large Language Models" was accepted at <span class="conf conf-aaai">AAAI 2027</span>.
 - **[Oct 2026]** Our paper "Beyond Linear Activation Steering: Invertible Latent Transformations for Controlling LLM Behavior" was accepted at <span class="conf conf-neurips">NeurIPS 2026</span> as a **Spotlight**, and also at the [NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents (TTCL)](https://ttcl-agents.github.io/).
 - **[Oct 2026]** I received the NeurIPS 2026 Financial Assistance Award.
-- **[Sep 2026]** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at <span class="conf conf-emnlp">EMNLP 2026</span>.
+- **[Sep 2026]** Our paper "Retrieved But Not Reliable: Failures, Attacks, and Defenses in Retrieval-Augmented Generation" was accepted at <span class="conf conf-emnlp">EMNLP 2026</span> [[pdf](https://aclanthology.org/2026.findings-emnlp.1269.pdf)].
 - **[Sep 2026]** I am serving as a reviewer for ICLR 2027.
 - **[Sep 2026]** I am serving as a reviewer for ACL Rolling Review (May, Sep, and Oct 2026 cycles).
 - **[Sep 2026]** I am serving as a reviewer for NeurIPS 2026.
